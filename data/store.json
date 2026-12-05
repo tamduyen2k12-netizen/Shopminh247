@@ -1,0 +1,1228 @@
+{
+  "version": 19,
+  "updatedAt": "2026-12-05T12:04:30.807Z",
+  "settings": {
+    "brandName": "Shopminh247",
+    "tagline": "Hệ thống cung cấp tài khoản AI, phần mềm bản quyền & VPS Cloud uy tín, giá tốt nhất cho học sinh, sinh viên.",
+    "heroBadge": "TÀI KHOẢN AI CHÍNH HÃNG",
+    "heroTitle": "Công cụ AI hạt dẻ cho học sinh, sinh viên — kích hoạt trong vài phút",
+    "heroSubtitle": "Hệ thống giao tự động 24/7, bảo hành suốt thời gian sử dụng, hỗ trợ nhanh chóng qua Zalo & Telegram.",
+    "announcementText": "Ưu đãi tháng này: Nhập mã MINH247 giảm ngay 10% (tối đa cho mọi đơn từ 50.000₫) — Giao tự động 24/7!",
+    "announcementActive": true,
+    "maintenanceMode": false,
+    "zaloUrl": "",
+    "telegramUrl": "https://t.me/shopminh247",
+    "facebookUrl": "https://facebook.com/shopminh247",
+    "supportEmail": "support@shopminh247.vn",
+    "workingHours": "08:00 - 23:00 (Tất cả các ngày trong tuần)",
+    "bankBin": "970422",
+    "bankName": "MB Bank",
+    "bankAccountNo": "0989940968",
+    "bankAccountName": "HA HOANG MINH"
+  },
+  "categories": [
+    {
+      "id": "cat_chatgpt",
+      "slug": "chat-gpt",
+      "name": "Chat GPT",
+      "iconKey": "chatgpt",
+      "description": "Tài khoản ChatGPT Plus / Team ổn định, giá sinh viên",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "id": "cat_gemini",
+      "slug": "gemini-antigravity-veo",
+      "name": "Gemini - Antigravity - Veo",
+      "iconKey": "antigravity",
+      "description": "Gói Google AI Pro, Antigravity & Veo chính hãng",
+      "sortOrder": 2,
+      "active": true
+    },
+    {
+      "id": "cat_cursor",
+      "slug": "cursor-now",
+      "name": "Cursor Now",
+      "iconKey": "cursor",
+      "description": "Tài khoản Cursor IDE Pro & request fast tốc độ cao",
+      "sortOrder": 3,
+      "active": true
+    },
+    {
+      "id": "cat_codex",
+      "slug": "api-codex",
+      "name": "API-CODEX",
+      "iconKey": "codex",
+      "description": "API GPT / Codex token ổn định cho lập trình viên",
+      "sortOrder": 4,
+      "active": true
+    },
+    {
+      "id": "cat_capcut",
+      "slug": "capcut",
+      "name": "Capcut",
+      "iconKey": "capcut",
+      "description": "Tài khoản CapCut Pro chỉnh sửa video chuyên nghiệp",
+      "sortOrder": 5,
+      "active": true
+    },
+    {
+      "id": "cat_canva",
+      "slug": "canva",
+      "name": "Canva",
+      "iconKey": "canva",
+      "description": "Canva Pro chính chủ nâng cấp trên email cá nhân",
+      "sortOrder": 6,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_a2605b1a317d",
+      "slug": "gemini-antigravity-ultra-chinh-hang-goi-18-thang",
+      "name": "Gemini - Antigravity ultra Chính Hãng - Gói 18 Tháng",
+      "categoryId": "cat_gemini",
+      "price": 150000,
+      "deliveryType": "auto",
+      "stockCount": 9,
+      "soldCount": 1,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "antigravity",
+      "shortDescription": "Kích hoạt nhanh, bảo hành uy tín.",
+      "description": "Gemini - Antigravity ultra Chính Hãng",
+      "warranty": "Bảo hành 1 đổi 1 suốt thời gian sử dụng",
+      "durationLabel": "18 Tháng",
+      "createdAt": "2026-12-05T11:59:48.774Z",
+      "updatedAt": "2026-12-05T12:04:30.806Z"
+    },
+    {
+      "id": "prod_gemini_pro",
+      "slug": "gemini-antigravity-pro-chinh-hang-1-thang",
+      "name": "Gemini - Antigravity Pro Chính Hãng - Gói 1 Tháng",
+      "categoryId": "cat_gemini",
+      "price": 99000,
+      "originalPrice": 149000,
+      "deliveryType": "auto",
+      "stockCount": 4,
+      "soldCount": 149,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "antigravity",
+      "shortDescription": "Tài khoản Google AI Pro kèm Antigravity & Veo video thế hệ mới.",
+      "description": "Bao gồm Gemini Advanced, Antigravity IDE quota cao, Veo tạo video AI và 2TB lưu trữ Google One. Giao tài khoản tự động ngay sau khi thanh toán, hướng dẫn đăng nhập chi tiết.",
+      "warranty": "Bảo hành 1 đổi 1 suốt 30 ngày sử dụng",
+      "durationLabel": "30 ngày",
+      "createdAt": "2026-12-02T11:54:51.196Z",
+      "updatedAt": "2026-12-05T11:57:51.997Z"
+    },
+    {
+      "id": "prod_capcut_70d",
+      "slug": "capcut-pro-team-70-ngay",
+      "name": "CapCut Pro Team 70 Ngày",
+      "categoryId": "cat_capcut",
+      "price": 35000,
+      "originalPrice": 59000,
+      "deliveryType": "auto",
+      "stockCount": 5,
+      "soldCount": 312,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "capcut",
+      "shortDescription": "Mở khóa toàn bộ hiệu ứng Pro, xuất video 4K không logo.",
+      "description": "Tài khoản CapCut Pro Team thời hạn 70 ngày, dùng được trên cả điện thoại (iOS/Android) và máy tính (Windows/macOS). Xuất video 4K 60fps, mở khóa full template và AI captions.",
+      "warranty": "Bảo hành full 70 ngày",
+      "durationLabel": "70 ngày",
+      "createdAt": "2026-12-02T18:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_capcut_1m",
+      "slug": "chinh-chu-capcut-pro-1-thang",
+      "name": "[CHÍNH CHỦ] CapCut Pro 1 Tháng",
+      "categoryId": "cat_capcut",
+      "price": 69000,
+      "originalPrice": 99000,
+      "deliveryType": "auto",
+      "stockCount": 4,
+      "soldCount": 205,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "capcut",
+      "shortDescription": "Nâng cấp trực tiếp trên tài khoản chính chủ, giữ nguyên dự án.",
+      "description": "Kích hoạt gói CapCut Pro 1 tháng chính chủ, đồng bộ Cloud toàn bộ project cũ, bảo mật tuyệt đối và không bị văng tài khoản.",
+      "warranty": "Bảo hành trọn gói 30 ngày",
+      "durationLabel": "1 tháng",
+      "createdAt": "2026-12-02T23:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_codex_1d",
+      "slug": "api-gpt-5-codex-1-ngay",
+      "name": "API GPT-5.4 / Codex 1 Ngày",
+      "categoryId": "cat_codex",
+      "price": 25000,
+      "originalPrice": 35000,
+      "deliveryType": "auto",
+      "stockCount": 6,
+      "soldCount": 420,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "codex",
+      "shortDescription": "Key API tốc độ cao cho Codex CLI, Cursor & VS Code.",
+      "description": "API Key chuyên dụng hỗ trợ OpenAI-compatible endpoint, độ trễ thấp, phù hợp chạy đồ án, debug nhanh và trải nghiệm Codex trong 24 giờ.",
+      "warranty": "Bảo hành uptime 99.9% suốt 24h",
+      "durationLabel": "1 ngày",
+      "createdAt": "2026-12-03T04:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_codex_7d",
+      "slug": "api-gpt-5-codex-7-ngay",
+      "name": "API GPT-5.4 / Codex 7 Ngày",
+      "categoryId": "cat_codex",
+      "price": 89000,
+      "originalPrice": 120000,
+      "deliveryType": "auto",
+      "stockCount": 4,
+      "soldCount": 196,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "codex",
+      "shortDescription": "Gói API 7 ngày tiết kiệm, quota cao cho lập trình viên.",
+      "description": "Key API Codex thời hạn 7 ngày với hạn mức cao, tương thích hoàn toàn với OpenAI SDK, Cline, Roo Code và Codex CLI.",
+      "warranty": "Bảo hành đổi key mới nếu lỗi",
+      "durationLabel": "7 ngày",
+      "createdAt": "2026-12-03T07:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_codex_1m",
+      "slug": "api-gpt-5-codex-1-thang",
+      "name": "API GPT-5.4 / Codex 1 Tháng",
+      "categoryId": "cat_codex",
+      "price": 120000,
+      "originalPrice": 180000,
+      "deliveryType": "auto",
+      "stockCount": 2,
+      "soldCount": 276,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "codex",
+      "shortDescription": "Gói tháng tối ưu chi phí nhất cho sinh viên CNTT & dev.",
+      "description": "API GPT-5.4 / Codex gói 30 ngày không giới hạn số dự án, hỗ trợ streaming mượt mà, kèm tài liệu tích hợp chỉ trong 2 phút.",
+      "warranty": "Bảo hành suốt 30 ngày",
+      "durationLabel": "30 ngày",
+      "createdAt": "2026-12-03T09:54:51.196Z",
+      "updatedAt": "2026-12-05T11:56:28.418Z"
+    },
+    {
+      "id": "prod_cursor_1500",
+      "slug": "cursor-now-1500-request-30-ngay",
+      "name": "Cursor Now 1500 request 30 ngày",
+      "categoryId": "cat_cursor",
+      "price": 245000,
+      "originalPrice": 299000,
+      "deliveryType": "manual",
+      "stockCount": 18,
+      "soldCount": 164,
+      "isHot": true,
+      "active": true,
+      "artworkKey": "cursor",
+      "shortDescription": "1500 fast requests chất lượng cao, dùng Claude & GPT mới nhất.",
+      "description": "Tài khoản Cursor Now với 1500 fast request trong 30 ngày, hỗ trợ Claude Sonnet, Gemini Pro, GPT-5.4 và Composer/Agent mode không giới hạn tab autocomplete.",
+      "warranty": "Bảo hành full request & 30 ngày",
+      "durationLabel": "30 ngày",
+      "createdAt": "2026-12-03T11:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_cursor_1000",
+      "slug": "cursor-now-1000-request-30-ngay",
+      "name": "Cursor Now 1000 request 30 ngày",
+      "categoryId": "cat_cursor",
+      "price": 185000,
+      "originalPrice": 229000,
+      "deliveryType": "manual",
+      "stockCount": 12,
+      "soldCount": 118,
+      "isHot": false,
+      "active": true,
+      "artworkKey": "cursor",
+      "shortDescription": "1000 fast requests trong 30 ngày cho lập trình hàng ngày.",
+      "description": "Gói Cursor Now 1000 request phù hợp cho sinh viên làm bài tập lớn và developer làm freelance. Xử lý kích hoạt trong 5-10 phút.",
+      "warranty": "Bảo hành full 30 ngày",
+      "durationLabel": "30 ngày",
+      "createdAt": "2026-12-03T13:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_cursor_2500",
+      "slug": "cursor-now-2500-request-30-ngay",
+      "name": "Cursor Now 2500 request 30 ngày",
+      "categoryId": "cat_cursor",
+      "price": 375000,
+      "originalPrice": 449000,
+      "deliveryType": "manual",
+      "stockCount": 9,
+      "soldCount": 73,
+      "isHot": false,
+      "active": true,
+      "artworkKey": "cursor",
+      "shortDescription": "Gói cao cấp 2500 fast requests dành cho team & power dev.",
+      "description": "Hạn mức lớn 2500 fast requests/tháng, ưu tiên xử lý nhanh và hỗ trợ kỹ thuật trực tiếp qua Zalo/Telegram.",
+      "warranty": "Bảo hành 1 đổi 1 suốt 30 ngày",
+      "durationLabel": "30 ngày",
+      "createdAt": "2026-12-03T15:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_cursor_500",
+      "slug": "cursor-now-500-request-30-ngay",
+      "name": "Cursor Now 500 request 30 ngày",
+      "categoryId": "cat_cursor",
+      "price": 89000,
+      "originalPrice": 129000,
+      "deliveryType": "manual",
+      "stockCount": 0,
+      "soldCount": 289,
+      "isHot": false,
+      "active": true,
+      "artworkKey": "cursor",
+      "shortDescription": "Gói tiết kiệm 500 request — hiện tạm hết hàng, sắp bổ sung.",
+      "description": "Gói Cursor Now 500 request 30 ngày giá sinh viên. Admin có thể cập nhật tồn kho ngay trong trang quản trị để mở bán lại lập tức.",
+      "warranty": "Bảo hành 30 ngày",
+      "durationLabel": "30 ngày",
+      "createdAt": "2026-12-03T17:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_chatgpt_plus",
+      "slug": "chatgpt-plus-chinh-hang-1-thang",
+      "name": "ChatGPT Plus Dùng Riêng - 1 Tháng",
+      "categoryId": "cat_chatgpt",
+      "price": 115000,
+      "originalPrice": 169000,
+      "deliveryType": "auto",
+      "stockCount": 4,
+      "soldCount": 340,
+      "isHot": false,
+      "active": true,
+      "artworkKey": "chatgpt",
+      "shortDescription": "Trải nghiệm GPT-5, phân tích file, tạo ảnh & giọng nói mượt mà.",
+      "description": "Tài khoản ChatGPT Plus ổn định, hỗ trợ đầy đủ tính năng Deep Research, Code Interpreter, tạo ảnh và tải tài liệu không giới hạn.",
+      "warranty": "Bảo hành 1 đổi 1 trong 30 ngày",
+      "durationLabel": "30 ngày",
+      "createdAt": "2026-12-03T19:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    },
+    {
+      "id": "prod_canva_pro",
+      "slug": "canva-pro-chinh-chu-1-nam",
+      "name": "Canva Pro Chính Chủ - 1 Năm",
+      "categoryId": "cat_canva",
+      "price": 49000,
+      "originalPrice": 99000,
+      "deliveryType": "auto",
+      "stockCount": 5,
+      "soldCount": 412,
+      "isHot": false,
+      "active": true,
+      "artworkKey": "canva",
+      "shortDescription": "Mở khóa toàn bộ kho mẫu thiết kế, xóa nền AI, font Việt hóa.",
+      "description": "Nâng cấp Canva Pro thời hạn 1 năm, sử dụng đầy đủ Magic Studio, xóa nền 1 chạm, kho hơn 100 triệu ảnh và tài nguyên bản quyền.",
+      "warranty": "Bảo hành trọn gói 12 tháng",
+      "durationLabel": "1 năm",
+      "createdAt": "2026-12-03T21:54:51.196Z",
+      "updatedAt": "2026-12-05T11:54:51.196Z"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv_gem_1",
+      "productId": "prod_gemini_pro",
+      "payload": "gemini.pro.01@shopminh247.vn | Pass: MinhAI#2471 | Recovery: backup@shopminh247.vn",
+      "note": "Lô Gemini Pro tháng này",
+      "status": "sold",
+      "createdAt": "2026-12-04T11:54:51.196Z",
+      "orderId": "ord_6e6ed7d47ef0",
+      "soldAt": "2026-12-05T11:57:51.997Z"
+    },
+    {
+      "id": "inv_gem_2",
+      "productId": "prod_gemini_pro",
+      "payload": "gemini.pro.02@shopminh247.vn | Pass: MinhAI#2472 | Recovery: backup@shopminh247.vn",
+      "note": "Lô Gemini Pro tháng này",
+      "status": "available",
+      "createdAt": "2026-12-04T11:54:51.196Z"
+    },
+    {
+      "id": "inv_gem_3",
+      "productId": "prod_gemini_pro",
+      "payload": "gemini.pro.03@shopminh247.vn | Pass: MinhAI#2473 | Recovery: backup@shopminh247.vn",
+      "note": "Lô Gemini Pro tháng này",
+      "status": "available",
+      "createdAt": "2026-12-04T11:54:51.196Z"
+    },
+    {
+      "id": "inv_gem_4",
+      "productId": "prod_gemini_pro",
+      "payload": "gemini.pro.04@shopminh247.vn | Pass: MinhAI#2474 | Recovery: backup@shopminh247.vn",
+      "note": "Lô Gemini Pro tháng này",
+      "status": "available",
+      "createdAt": "2026-12-04T11:54:51.196Z"
+    },
+    {
+      "id": "inv_gem_5",
+      "productId": "prod_gemini_pro",
+      "payload": "gemini.pro.05@shopminh247.vn | Pass: MinhAI#2475 | Recovery: backup@shopminh247.vn",
+      "note": "Lô Gemini Pro tháng này",
+      "status": "available",
+      "createdAt": "2026-12-04T11:54:51.196Z"
+    },
+    {
+      "id": "inv_cc70_1",
+      "productId": "prod_capcut_70d",
+      "payload": "capcut.team01@shopminh247.vn | Pass: CapCut70@1",
+      "note": "Team 70 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T15:54:51.196Z"
+    },
+    {
+      "id": "inv_cc70_2",
+      "productId": "prod_capcut_70d",
+      "payload": "capcut.team02@shopminh247.vn | Pass: CapCut70@2",
+      "note": "Team 70 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T15:54:51.196Z"
+    },
+    {
+      "id": "inv_cc70_3",
+      "productId": "prod_capcut_70d",
+      "payload": "capcut.team03@shopminh247.vn | Pass: CapCut70@3",
+      "note": "Team 70 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T15:54:51.196Z"
+    },
+    {
+      "id": "inv_cc70_4",
+      "productId": "prod_capcut_70d",
+      "payload": "capcut.team04@shopminh247.vn | Pass: CapCut70@4",
+      "note": "Team 70 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T15:54:51.196Z"
+    },
+    {
+      "id": "inv_cc70_5",
+      "productId": "prod_capcut_70d",
+      "payload": "capcut.team05@shopminh247.vn | Pass: CapCut70@5",
+      "note": "Team 70 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T15:54:51.196Z"
+    },
+    {
+      "id": "inv_cc1m_1",
+      "productId": "prod_capcut_1m",
+      "payload": "LINK-INVITE-CAPCUT-PRO-247-100 | Mã kích hoạt: CC-PRO-2470",
+      "note": "Gói chính chủ 1 tháng",
+      "status": "available",
+      "createdAt": "2026-12-04T17:54:51.196Z"
+    },
+    {
+      "id": "inv_cc1m_2",
+      "productId": "prod_capcut_1m",
+      "payload": "LINK-INVITE-CAPCUT-PRO-247-101 | Mã kích hoạt: CC-PRO-2471",
+      "note": "Gói chính chủ 1 tháng",
+      "status": "available",
+      "createdAt": "2026-12-04T17:54:51.196Z"
+    },
+    {
+      "id": "inv_cc1m_3",
+      "productId": "prod_capcut_1m",
+      "payload": "LINK-INVITE-CAPCUT-PRO-247-102 | Mã kích hoạt: CC-PRO-2472",
+      "note": "Gói chính chủ 1 tháng",
+      "status": "available",
+      "createdAt": "2026-12-04T17:54:51.196Z"
+    },
+    {
+      "id": "inv_cc1m_4",
+      "productId": "prod_capcut_1m",
+      "payload": "LINK-INVITE-CAPCUT-PRO-247-103 | Mã kích hoạt: CC-PRO-2473",
+      "note": "Gói chính chủ 1 tháng",
+      "status": "available",
+      "createdAt": "2026-12-04T17:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1_1",
+      "productId": "prod_codex_1d",
+      "payload": "sk-sm247-codex1d-live-8810xk9p | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 1 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T19:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1_2",
+      "productId": "prod_codex_1d",
+      "payload": "sk-sm247-codex1d-live-8811xk9p | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 1 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T19:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1_3",
+      "productId": "prod_codex_1d",
+      "payload": "sk-sm247-codex1d-live-8812xk9p | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 1 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T19:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1_4",
+      "productId": "prod_codex_1d",
+      "payload": "sk-sm247-codex1d-live-8813xk9p | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 1 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T19:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1_5",
+      "productId": "prod_codex_1d",
+      "payload": "sk-sm247-codex1d-live-8814xk9p | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 1 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T19:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1_6",
+      "productId": "prod_codex_1d",
+      "payload": "sk-sm247-codex1d-live-8815xk9p | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 1 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T19:54:51.196Z"
+    },
+    {
+      "id": "inv_cd7_1",
+      "productId": "prod_codex_7d",
+      "payload": "sk-sm247-codex7d-live-7710qm2z | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 7 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T20:54:51.196Z"
+    },
+    {
+      "id": "inv_cd7_2",
+      "productId": "prod_codex_7d",
+      "payload": "sk-sm247-codex7d-live-7711qm2z | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 7 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T20:54:51.196Z"
+    },
+    {
+      "id": "inv_cd7_3",
+      "productId": "prod_codex_7d",
+      "payload": "sk-sm247-codex7d-live-7712qm2z | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 7 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T20:54:51.196Z"
+    },
+    {
+      "id": "inv_cd7_4",
+      "productId": "prod_codex_7d",
+      "payload": "sk-sm247-codex7d-live-7713qm2z | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 7 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T20:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1m_1",
+      "productId": "prod_codex_1m",
+      "payload": "sk-sm247-codex30d-live-9910vn7t | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 30 ngày",
+      "status": "sold",
+      "createdAt": "2026-12-04T21:54:51.196Z",
+      "orderId": "ord_010f02b97b22",
+      "soldAt": "2026-12-05T11:56:28.418Z"
+    },
+    {
+      "id": "inv_cd1m_2",
+      "productId": "prod_codex_1m",
+      "payload": "sk-sm247-codex30d-live-9911vn7t | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 30 ngày",
+      "status": "sold",
+      "createdAt": "2026-12-04T21:54:51.196Z",
+      "orderId": "ord_010f02b97b22",
+      "soldAt": "2026-12-05T11:56:28.418Z"
+    },
+    {
+      "id": "inv_cd1m_3",
+      "productId": "prod_codex_1m",
+      "payload": "sk-sm247-codex30d-live-9912vn7t | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 30 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T21:54:51.196Z"
+    },
+    {
+      "id": "inv_cd1m_4",
+      "productId": "prod_codex_1m",
+      "payload": "sk-sm247-codex30d-live-9913vn7t | BaseURL: https://api.shopminh247.vn/v1",
+      "note": "Key 30 ngày",
+      "status": "available",
+      "createdAt": "2026-12-04T21:54:51.196Z"
+    },
+    {
+      "id": "inv_gpt_1",
+      "productId": "prod_chatgpt_plus",
+      "payload": "gptplus.01@shopminh247.vn | Pass: GptPlus#2471",
+      "note": "ChatGPT Plus",
+      "status": "available",
+      "createdAt": "2026-12-04T23:54:51.196Z"
+    },
+    {
+      "id": "inv_gpt_2",
+      "productId": "prod_chatgpt_plus",
+      "payload": "gptplus.02@shopminh247.vn | Pass: GptPlus#2472",
+      "note": "ChatGPT Plus",
+      "status": "available",
+      "createdAt": "2026-12-04T23:54:51.196Z"
+    },
+    {
+      "id": "inv_gpt_3",
+      "productId": "prod_chatgpt_plus",
+      "payload": "gptplus.03@shopminh247.vn | Pass: GptPlus#2473",
+      "note": "ChatGPT Plus",
+      "status": "available",
+      "createdAt": "2026-12-04T23:54:51.196Z"
+    },
+    {
+      "id": "inv_gpt_4",
+      "productId": "prod_chatgpt_plus",
+      "payload": "gptplus.04@shopminh247.vn | Pass: GptPlus#2474",
+      "note": "ChatGPT Plus",
+      "status": "available",
+      "createdAt": "2026-12-04T23:54:51.196Z"
+    },
+    {
+      "id": "inv_canva_1",
+      "productId": "prod_canva_pro",
+      "payload": "https://canva.com/brand/join?token=SM247-PRO-YEAR-500",
+      "note": "Link mời Canva Pro 1 năm",
+      "status": "available",
+      "createdAt": "2026-12-05T01:54:51.196Z"
+    },
+    {
+      "id": "inv_canva_2",
+      "productId": "prod_canva_pro",
+      "payload": "https://canva.com/brand/join?token=SM247-PRO-YEAR-501",
+      "note": "Link mời Canva Pro 1 năm",
+      "status": "available",
+      "createdAt": "2026-12-05T01:54:51.196Z"
+    },
+    {
+      "id": "inv_canva_3",
+      "productId": "prod_canva_pro",
+      "payload": "https://canva.com/brand/join?token=SM247-PRO-YEAR-502",
+      "note": "Link mời Canva Pro 1 năm",
+      "status": "available",
+      "createdAt": "2026-12-05T01:54:51.196Z"
+    },
+    {
+      "id": "inv_canva_4",
+      "productId": "prod_canva_pro",
+      "payload": "https://canva.com/brand/join?token=SM247-PRO-YEAR-503",
+      "note": "Link mời Canva Pro 1 năm",
+      "status": "available",
+      "createdAt": "2026-12-05T01:54:51.196Z"
+    },
+    {
+      "id": "inv_canva_5",
+      "productId": "prod_canva_pro",
+      "payload": "https://canva.com/brand/join?token=SM247-PRO-YEAR-504",
+      "note": "Link mời Canva Pro 1 năm",
+      "status": "available",
+      "createdAt": "2026-12-05T01:54:51.196Z"
+    }
+  ],
+  "vpsPlans": [
+    {
+      "id": "vps_nano",
+      "slug": "cloud-nano",
+      "name": "Cloud Nano",
+      "monthlyPrice": 45000,
+      "tagline": "Phù hợp treo tool nhẹ, bot Telegram, học Linux",
+      "cpu": "1 vCPU",
+      "ram": "1 GB RAM",
+      "ssd": "20 GB SSD NVMe",
+      "osSummary": "Windows / Linux",
+      "osOptions": [
+        "Ubuntu 22.04 LTS",
+        "Ubuntu 24.04 LTS",
+        "Debian 12",
+        "Windows Server 2019"
+      ],
+      "bandwidth": "Không giới hạn (100Mbps)",
+      "isPopular": false,
+      "active": true,
+      "stockCount": 25,
+      "sortOrder": 1
+    },
+    {
+      "id": "vps_starter",
+      "slug": "cloud-starter",
+      "name": "Cloud Starter",
+      "monthlyPrice": 68000,
+      "tagline": "Tối ưu cho web đồ án, Docker, automation n8n",
+      "cpu": "1 vCPU",
+      "ram": "2 GB RAM",
+      "ssd": "30 GB SSD NVMe",
+      "osSummary": "Windows / Linux",
+      "osOptions": [
+        "Ubuntu 22.04 LTS",
+        "Ubuntu 24.04 LTS",
+        "Debian 12",
+        "Windows Server 2022",
+        "CentOS Stream 9"
+      ],
+      "bandwidth": "Không giới hạn (200Mbps)",
+      "isPopular": true,
+      "active": true,
+      "stockCount": 30,
+      "sortOrder": 2
+    },
+    {
+      "id": "vps_basic",
+      "slug": "cloud-basic",
+      "name": "Cloud Basic",
+      "monthlyPrice": 102000,
+      "tagline": "Chạy mượt Windows Remote Desktop, Node.js & DB",
+      "cpu": "2 vCPU",
+      "ram": "4 GB RAM",
+      "ssd": "45 GB SSD NVMe",
+      "osSummary": "Windows / Linux",
+      "osOptions": [
+        "Ubuntu 22.04 LTS",
+        "Ubuntu 24.04 LTS",
+        "Windows Server 2022",
+        "Windows 10 Lite",
+        "Debian 12"
+      ],
+      "bandwidth": "Không giới hạn (300Mbps)",
+      "isPopular": false,
+      "active": true,
+      "stockCount": 20,
+      "sortOrder": 3
+    },
+    {
+      "id": "vps_standard",
+      "slug": "cloud-standard",
+      "name": "Cloud Standard",
+      "monthlyPrice": 164000,
+      "tagline": "Hiệu năng cao cho production app, game server nhỏ",
+      "cpu": "4 vCPU",
+      "ram": "8 GB RAM",
+      "ssd": "60 GB SSD NVMe",
+      "osSummary": "Windows / Linux",
+      "osOptions": [
+        "Ubuntu 22.04 LTS",
+        "Ubuntu 24.04 LTS",
+        "Windows Server 2022",
+        "Windows 10 Pro",
+        "Debian 12"
+      ],
+      "bandwidth": "Không giới hạn (500Mbps)",
+      "isPopular": false,
+      "active": true,
+      "stockCount": 15,
+      "sortOrder": 4
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn_minh247",
+      "code": "MINH247",
+      "type": "percent",
+      "value": 10,
+      "minOrder": 50000,
+      "maxUses": 500,
+      "usedCount": 24,
+      "active": true,
+      "description": "Giảm 10% cho đơn từ 50.000₫ nhân dịp ra mắt Shopminh247"
+    },
+    {
+      "id": "cpn_sinhvien",
+      "code": "SINHVIEN",
+      "type": "fixed",
+      "value": 15000,
+      "minOrder": 80000,
+      "maxUses": 200,
+      "usedCount": 12,
+      "active": true,
+      "description": "Trợ giá sinh viên giảm thẳng 15.000₫ cho đơn từ 80.000₫"
+    }
+  ],
+  "banners": [
+    {
+      "id": "bnr_cursor",
+      "title": "CURSOR",
+      "subtitle": "TRỢ LÝ LẬP TRÌNH AI HÀNG ĐẦU CHO DEVELOPER & SINH VIÊN",
+      "badge": "BÁN CHẠY NHẤT",
+      "ctaText": "Xem gói Cursor Now",
+      "ctaLink": "#cat-cursor-now",
+      "theme": "cursor",
+      "highlights": [
+        "Claude & GPT mới",
+        "Fast Request cao",
+        "Agent tự sửa bug",
+        "Bảo hành 1 đổi 1",
+        "Kích hoạt cực nhanh"
+      ],
+      "active": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "bnr_antigravity",
+      "title": "GEMINI & ANTIGRAVITY PRO",
+      "subtitle": "TÀI KHOẢN GOOGLE AI PRO CHÍNH HÃNG — GIAO TỰ ĐỘNG 24/7",
+      "badge": "GIAO TỰ ĐỘNG",
+      "ctaText": "Mua ngay 99.000₫",
+      "ctaLink": "#cat-gemini-antigravity-veo",
+      "theme": "antigravity",
+      "highlights": [
+        "Antigravity Pro",
+        "Gemini Advanced",
+        "Veo tạo video AI",
+        "2TB Google One",
+        "Bảo hành trọn gói"
+      ],
+      "active": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "bnr_vps",
+      "title": "VPS CLOUD NVME",
+      "subtitle": "CHỈ TỪ 45.000₫ / THÁNG — HỖ TRỢ WINDOWS & LINUX FULL QUYỀN",
+      "badge": "UPTIME 99.9%",
+      "ctaText": "Xem bảng giá VPS",
+      "ctaLink": "#vps-cloud",
+      "theme": "vps",
+      "highlights": [
+        "Ổ cứng NVMe Enterprise",
+        "Băng thông không giới hạn",
+        "Cài đặt lại OS 1 chạm",
+        "IP riêng sạch 100%",
+        "Hỗ trợ 24/7"
+      ],
+      "active": true,
+      "sortOrder": 3
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Quản trị viên Minh",
+      "email": "admin@shopminh247.vn",
+      "phone": "0987654321",
+      "passwordHash": "5c6406f6ce839e7e97b0c6037c59768c:646614a7b656704c376df13e05fa50169526a16484ffae3b566b5b19134f287fd7ddf8311742c50be8e76ebcbb2499861e6ff35ac0fef88e03299263abbaeff3",
+      "role": "admin",
+      "balance": 10000000,
+      "createdAt": "2026-11-30T11:54:51.243Z"
+    },
+    {
+      "id": "usr_demo",
+      "name": "Nguyễn Văn Sinh Viên",
+      "email": "khach@shopminh247.vn",
+      "phone": "0912345678",
+      "passwordHash": "334760acee9b17d0e431f0107bcc5dd4:bd90201e908b509aba4d5d5fd2b570798a44e6c875dd14a71f11a104262e24c4bc0b0a04909ab4b797e7459de1498aa82058a574722c1f03cefd546010694530",
+      "role": "customer",
+      "balance": 700000,
+      "createdAt": "2026-12-03T11:54:51.286Z"
+    },
+    {
+      "id": "usr_7612d9c9bc7b",
+      "name": "THPT Chuyên Hùng Vương",
+      "email": "thptchuyenhungvuong.info@gmail.com",
+      "phone": "83848548548",
+      "passwordHash": "a5dd6768906445a8eac02c08266ed731:2f681375bc98ff0770ed30c384dd3f8507a563ac33e39d390c7fe3dc0a89f4a3500448027e5988d2e1af23a75473476db84a191397df65b1b565f04f55782375",
+      "role": "customer",
+      "balance": 100000,
+      "createdAt": "2026-12-05T11:55:12.455Z"
+    },
+    {
+      "id": "usr_b3912b42e4a9",
+      "name": "THPT Chuyên Hùng Vương",
+      "email": "huyvt702@gmail.com",
+      "phone": "85487547854",
+      "passwordHash": "8ec517be293ff619803c1f1f2b2e7206:a864ef708f650e1872140b20faca9e8e08a256b08a4c4fbef84bced0779b52dc7cd1e4fe6ee37be46d36379b19a68d30b4b32252fd5a414a514e28a9ebc31cf3",
+      "role": "customer",
+      "balance": 500000,
+      "createdAt": "2026-12-05T11:57:16.451Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_0533cc962ec7",
+      "orderCode": "SM247-782650",
+      "userId": "usr_b3912b42e4a9",
+      "customerName": "THPT Chuyên Hùng Vương",
+      "customerEmail": "huyvt702@gmail.com",
+      "customerPhone": "85487547854",
+      "items": [
+        {
+          "itemType": "product",
+          "itemId": "prod_a2605b1a317d",
+          "name": "Gemini - Antigravity ultra Chính Hãng - Gói 18 Tháng",
+          "quantity": 1,
+          "unitPrice": 150000,
+          "deliveryType": "auto",
+          "artworkKey": "antigravity",
+          "deliveredCredentials": []
+        }
+      ],
+      "subtotal": 150000,
+      "discount": 0,
+      "total": 150000,
+      "paymentMethod": "vietqr",
+      "status": "pending_payment",
+      "customerConfirmedPayment": false,
+      "createdAt": "2026-12-05T12:04:30.806Z",
+      "updatedAt": "2026-12-05T12:04:30.806Z"
+    },
+    {
+      "id": "ord_6e6ed7d47ef0",
+      "orderCode": "SM247-868453",
+      "userId": "usr_b3912b42e4a9",
+      "customerName": "Quản trị viên Minh",
+      "customerEmail": "admin@shopminh247.vn",
+      "customerPhone": "0987654321",
+      "items": [
+        {
+          "itemType": "product",
+          "itemId": "prod_gemini_pro",
+          "name": "Gemini - Antigravity Pro Chính Hãng - Gói 1 Tháng",
+          "quantity": 1,
+          "unitPrice": 99000,
+          "deliveryType": "auto",
+          "artworkKey": "antigravity",
+          "deliveredCredentials": [
+            "gemini.pro.01@shopminh247.vn | Pass: MinhAI#2471 | Recovery: backup@shopminh247.vn"
+          ]
+        }
+      ],
+      "subtotal": 99000,
+      "discount": 0,
+      "total": 99000,
+      "paymentMethod": "vietqr",
+      "status": "completed",
+      "customerConfirmedPayment": true,
+      "customerConfirmedAt": "2026-12-05T11:57:27.066Z",
+      "createdAt": "2026-12-05T11:57:24.896Z",
+      "updatedAt": "2026-12-05T11:57:51.997Z"
+    },
+    {
+      "id": "ord_010f02b97b22",
+      "orderCode": "SM247-118314",
+      "userId": "usr_7612d9c9bc7b",
+      "customerName": "THPT Chuyên Hùng Vương",
+      "customerEmail": "thptchuyenhungvuong.info@gmail.com",
+      "customerPhone": "83848548548",
+      "items": [
+        {
+          "itemType": "product",
+          "itemId": "prod_codex_1m",
+          "name": "API GPT-5.4 / Codex 1 Tháng",
+          "quantity": 2,
+          "unitPrice": 120000,
+          "deliveryType": "auto",
+          "artworkKey": "codex",
+          "deliveredCredentials": [
+            "sk-sm247-codex30d-live-9910vn7t | BaseURL: https://api.shopminh247.vn/v1",
+            "sk-sm247-codex30d-live-9911vn7t | BaseURL: https://api.shopminh247.vn/v1"
+          ]
+        }
+      ],
+      "subtotal": 240000,
+      "discount": 0,
+      "total": 240000,
+      "paymentMethod": "vietqr",
+      "status": "completed",
+      "customerConfirmedPayment": true,
+      "customerConfirmedAt": "2026-12-05T11:55:47.423Z",
+      "createdAt": "2026-12-05T11:55:41.332Z",
+      "updatedAt": "2026-12-05T11:56:28.418Z"
+    },
+    {
+      "id": "ord_seed_1",
+      "orderCode": "SM247-810241",
+      "userId": "usr_demo",
+      "customerName": "Nguyễn Văn Sinh Viên",
+      "customerEmail": "khach@shopminh247.vn",
+      "customerPhone": "0912345678",
+      "items": [
+        {
+          "itemType": "product",
+          "itemId": "prod_gemini_pro",
+          "name": "Gemini - Antigravity Pro Chính Hãng - Gói 1 Tháng",
+          "quantity": 1,
+          "unitPrice": 99000,
+          "deliveryType": "auto",
+          "artworkKey": "antigravity",
+          "deliveredCredentials": [
+            "gemini.demo@shopminh247.vn | Pass: DemoAI#247 | Hỗ trợ Zalo: 0987654321"
+          ]
+        }
+      ],
+      "subtotal": 99000,
+      "discount": 0,
+      "total": 99000,
+      "paymentMethod": "wallet",
+      "status": "completed",
+      "createdAt": "2026-12-04T17:54:51.286Z",
+      "updatedAt": "2026-12-04T17:54:51.286Z"
+    },
+    {
+      "id": "ord_seed_2",
+      "orderCode": "SM247-810395",
+      "userId": "usr_demo",
+      "customerName": "Trần Gia Huy",
+      "customerEmail": "huy.dev@gmail.com",
+      "customerPhone": "0938112233",
+      "items": [
+        {
+          "itemType": "product",
+          "itemId": "prod_cursor_1500",
+          "name": "Cursor Now 1500 request 30 ngày",
+          "quantity": 1,
+          "unitPrice": 245000,
+          "deliveryType": "manual",
+          "artworkKey": "cursor",
+          "deliveredCredentials": []
+        }
+      ],
+      "subtotal": 245000,
+      "discount": 24500,
+      "couponCode": "MINH247",
+      "total": 220500,
+      "paymentMethod": "vietqr",
+      "status": "completed",
+      "customerNote": "Kích hoạt giúp mình email huy.dev@gmail.com nhé shop!",
+      "createdAt": "2026-12-05T08:54:51.286Z",
+      "updatedAt": "2026-12-05T11:56:41.453Z"
+    },
+    {
+      "id": "ord_seed_3",
+      "orderCode": "SM247-810412",
+      "customerName": "Lê Thảo Vy",
+      "customerEmail": "thaovy.design@gmail.com",
+      "customerPhone": "0977445566",
+      "items": [
+        {
+          "itemType": "vps",
+          "itemId": "vps_starter",
+          "name": "VPS Cloud Starter (1 tháng)",
+          "quantity": 1,
+          "unitPrice": 68000,
+          "deliveryType": "manual",
+          "vpsOs": "Ubuntu 22.04 LTS",
+          "vpsMonths": 1,
+          "deliveredCredentials": [
+            "IP: 103.162.44.218 | Port: 22 | User: root | Pass: VpsMinh#24799"
+          ]
+        }
+      ],
+      "subtotal": 68000,
+      "discount": 0,
+      "total": 68000,
+      "paymentMethod": "vietqr",
+      "status": "completed",
+      "createdAt": "2026-12-05T02:54:51.286Z",
+      "updatedAt": "2026-12-05T03:54:51.286Z"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep_0dabb5da4674",
+      "code": "NAP-941397",
+      "userId": "usr_b3912b42e4a9",
+      "userName": "THPT Chuyên Hùng Vương",
+      "userEmail": "huyvt702@gmail.com",
+      "amount": 500000,
+      "status": "approved",
+      "createdAt": "2026-12-05T12:02:22.094Z",
+      "processedAt": "2026-12-05T12:02:25.981Z"
+    },
+    {
+      "id": "dep_6ac5d1941dda",
+      "code": "NAP-299467",
+      "userId": "usr_7612d9c9bc7b",
+      "userName": "THPT Chuyên Hùng Vương",
+      "userEmail": "thptchuyenhungvuong.info@gmail.com",
+      "amount": 100000,
+      "status": "approved",
+      "createdAt": "2026-12-05T11:55:21.497Z",
+      "processedAt": "2026-12-05T12:02:12.202Z"
+    },
+    {
+      "id": "dep_seed_1",
+      "code": "NAP-247881",
+      "userId": "usr_demo",
+      "userName": "Nguyễn Văn Sinh Viên",
+      "userEmail": "khach@shopminh247.vn",
+      "amount": 200000,
+      "status": "approved",
+      "createdAt": "2026-12-05T10:54:51.286Z",
+      "processedAt": "2026-12-05T12:02:14.357Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_765537569fd7",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "NEW_ORDER",
+      "target": "SM247-782650",
+      "details": "Đơn mới SM247-782650 trị giá 150.000₫ (VietQR) — đang chờ Admin xác nhận nhận tiền.",
+      "createdAt": "2026-12-05T12:04:30.807Z"
+    },
+    {
+      "id": "log_87c82e721e7d",
+      "actor": "Quản trị viên Minh",
+      "action": "UPDATE_SETTINGS",
+      "target": "Shopminh247",
+      "details": "Cập nhật cài đặt cửa hàng, thông tin thanh toán VietQR & giao diện.",
+      "createdAt": "2026-12-05T12:04:20.019Z"
+    },
+    {
+      "id": "log_7a04538dd376",
+      "actor": "Quản trị viên Minh",
+      "action": "APPROVE_DEPOSIT",
+      "target": "NAP-941397",
+      "details": "Duyệt nạp 500.000₫ cho huyvt702@gmail.com.",
+      "createdAt": "2026-12-05T12:02:25.981Z"
+    },
+    {
+      "id": "log_0cd4f551c42e",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "DEPOSIT_REQUEST",
+      "target": "NAP-941397",
+      "details": "Tạo yêu cầu nạp ví 500.000₫ (NAP-941397).",
+      "createdAt": "2026-12-05T12:02:22.094Z"
+    },
+    {
+      "id": "log_882b4dbf7495",
+      "actor": "Quản trị viên Minh",
+      "action": "APPROVE_DEPOSIT",
+      "target": "NAP-247881",
+      "details": "Duyệt nạp 200.000₫ cho khach@shopminh247.vn.",
+      "createdAt": "2026-12-05T12:02:14.357Z"
+    },
+    {
+      "id": "log_a386aa8d8951",
+      "actor": "Quản trị viên Minh",
+      "action": "APPROVE_DEPOSIT",
+      "target": "NAP-299467",
+      "details": "Duyệt nạp 100.000₫ cho thptchuyenhungvuong.info@gmail.com.",
+      "createdAt": "2026-12-05T12:02:12.202Z"
+    },
+    {
+      "id": "log_30cb04d19ac6",
+      "actor": "Quản trị viên Minh",
+      "action": "UPDATE_PRODUCT",
+      "target": "Gemini - Antigravity ultra Chính Hãng - Gói 18 Tháng",
+      "details": "Cập nhật giá 150.000₫, kho 10.",
+      "createdAt": "2026-12-05T12:00:27.974Z"
+    },
+    {
+      "id": "log_2993e90bb2ac",
+      "actor": "Quản trị viên Minh",
+      "action": "CREATE_PRODUCT",
+      "target": "Gemini - Antigravity ultra Chính Hãng",
+      "details": "Thêm sản phẩm mới (150.000₫).",
+      "createdAt": "2026-12-05T11:59:48.778Z"
+    },
+    {
+      "id": "log_0ba833a55ec6",
+      "actor": "Quản trị viên Minh",
+      "action": "UPDATE_ORDER",
+      "target": "SM247-868453",
+      "details": "Cập nhật đơn SM247-868453: processing → completed.",
+      "createdAt": "2026-12-05T11:57:51.997Z"
+    },
+    {
+      "id": "log_9eb85df842d9",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "PAYMENT_CONFIRMED_BY_CUSTOMER",
+      "target": "SM247-868453",
+      "details": "Khách hàng báo đã chuyển khoản đơn SM247-868453 (99.000₫) — Chờ Admin kiểm tra tiền vào và duyệt gửi đơn.",
+      "createdAt": "2026-12-05T11:57:27.066Z"
+    },
+    {
+      "id": "log_dcfa2521fef4",
+      "actor": "Quản trị viên Minh",
+      "action": "NEW_ORDER",
+      "target": "SM247-868453",
+      "details": "Đơn mới SM247-868453 trị giá 99.000₫ (VietQR) — đang chờ Admin xác nhận nhận tiền.",
+      "createdAt": "2026-12-05T11:57:24.896Z"
+    },
+    {
+      "id": "log_b42abb85c1fb",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "REGISTER",
+      "target": "huyvt702@gmail.com",
+      "details": "Khách hàng mới đăng ký: THPT Chuyên Hùng Vương (huyvt702@gmail.com).",
+      "createdAt": "2026-12-05T11:57:16.451Z"
+    },
+    {
+      "id": "log_31ca982a9a30",
+      "actor": "Quản trị viên Minh",
+      "action": "UPDATE_ORDER",
+      "target": "SM247-810395",
+      "details": "Cập nhật đơn SM247-810395: processing → completed.",
+      "createdAt": "2026-12-05T11:56:41.453Z"
+    },
+    {
+      "id": "log_e3a52cfbe907",
+      "actor": "Quản trị viên Minh",
+      "action": "UPDATE_ORDER",
+      "target": "SM247-118314",
+      "details": "Cập nhật đơn SM247-118314: processing → completed.",
+      "createdAt": "2026-12-05T11:56:28.418Z"
+    },
+    {
+      "id": "log_07f1e2dc7063",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "PAYMENT_CONFIRMED_BY_CUSTOMER",
+      "target": "SM247-118314",
+      "details": "Khách hàng báo đã chuyển khoản đơn SM247-118314 (240.000₫) — Chờ Admin kiểm tra tiền vào và duyệt gửi đơn.",
+      "createdAt": "2026-12-05T11:55:47.423Z"
+    },
+    {
+      "id": "log_98622450f425",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "NEW_ORDER",
+      "target": "SM247-118314",
+      "details": "Đơn mới SM247-118314 trị giá 240.000₫ (VietQR) — đang chờ Admin xác nhận nhận tiền.",
+      "createdAt": "2026-12-05T11:55:41.333Z"
+    },
+    {
+      "id": "log_f3f4e650be35",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "DEPOSIT_REQUEST",
+      "target": "NAP-299467",
+      "details": "Tạo yêu cầu nạp ví 100.000₫ (NAP-299467).",
+      "createdAt": "2026-12-05T11:55:21.498Z"
+    },
+    {
+      "id": "log_68dcfc67d233",
+      "actor": "THPT Chuyên Hùng Vương",
+      "action": "REGISTER",
+      "target": "thptchuyenhungvuong.info@gmail.com",
+      "details": "Khách hàng mới đăng ký: THPT Chuyên Hùng Vương (thptchuyenhungvuong.info@gmail.com).",
+      "createdAt": "2026-12-05T11:55:12.455Z"
+    },
+    {
+      "id": "log_seed_1",
+      "actor": "Hệ thống",
+      "action": "BOOTSTRAP",
+      "target": "Shopminh247",
+      "details": "Khởi tạo cửa hàng Shopminh247 với danh mục, kho key tự động và bảng giá VPS Cloud.",
+      "createdAt": "2026-12-05T11:54:51.196Z"
+    }
+  ]
+}
